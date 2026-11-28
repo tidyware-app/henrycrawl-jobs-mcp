@@ -11,6 +11,9 @@ LinkedIn and Indeed job postings as JSON for your AI agent: exact post date, sal
 | [Indeed Jobs Scraper - Salary, Company Rating & Post Date](https://apify.com/henrycrawl/indeed-jobs-scraper) | $0.001 per row ($1 per 1,000) |
 
 
+**Ready-made example (open, change the input, run):**
+- [LinkedIn remote jobs posted in the last 24 hours, by keyword](https://apify.com/henrycrawl/linkedin-jobs-scraper/examples/linkedin-remote-jobs-last-24h)
+
 ## Remote MCP server for the whole bundle
 Remote URL (Claude "Add custom connector", Cursor, any MCP client):
 
