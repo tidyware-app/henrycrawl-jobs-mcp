@@ -7,7 +7,7 @@ LinkedIn and Indeed job postings as JSON for your AI agent: exact post date, sal
 
 | Tool | Price |
 |---|---|
-| [LinkedIn Jobs Scraper - Exact Post Date, No Browser Needed](https://apify.com/henrycrawl/linkedin-jobs-scraper) | $0.002 per row ($2 per 1,000) |
+| [LinkedIn Jobs Scraper - Exact Post Date, No Browser Needed](https://apify.com/henrycrawl/linkedin-jobs-scraper) | $0.0015 per row ($1.50 per 1,000) |
 | [Indeed Jobs Scraper - Salary, Company Rating & Post Date](https://apify.com/henrycrawl/indeed-jobs-scraper) | $0.001 per row ($1 per 1,000) |
 
 
@@ -48,7 +48,7 @@ Claude Desktop (`claude_desktop_config.json`), using your own Apify token: each 
 - LinkedIn job search by keyword + location with exact posting date
 - Indeed salaries parsed into min / max / period numbers
 - No LinkedIn login or cookies needed
-- Pay per result: $2 / 1,000 LinkedIn jobs, $1 / 1,000 Indeed jobs
+- Pay per result: $1.50 / 1,000 LinkedIn jobs, $1 / 1,000 Indeed jobs
 
 ## Example uses
 - Ask Claude: 'list every data-engineer job posted in Berlin this week and chart the salary ranges'
@@ -56,7 +56,7 @@ Claude Desktop (`claude_desktop_config.json`), using your own Apify token: each 
 
 ## FAQ
 **How am I billed?**
-Each tool call runs an Apify actor on your own Apify account; you pay per row returned ($2 per 1,000 LinkedIn jobs, $1 per 1,000 Indeed jobs). No subscription.
+Each tool call runs an Apify actor on your own Apify account; you pay per row returned ($1.50 per 1,000 LinkedIn jobs, $1 per 1,000 Indeed jobs). No subscription.
 
 **Do I need a LinkedIn account?**
 No. The LinkedIn tool reads public job listings without login or cookies.
